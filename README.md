@@ -6,7 +6,7 @@ A free, single-page web tool for small business owners. Paste a Google or Yelp r
 
 ## Why
 
-Family shops — restaurants, salons, auto shops, groomers, small retailers — get reviews. Replying well takes time the owner doesn't have, and most "AI review responder" SaaS tools cost $40–$200/month and write in stiff corporate-speak nobody trusts.
+Family shops — restaurants, salons, auto shops, pet grooming, small retailers — get reviews. Replying well takes time the owner doesn't have, and most "AI review responder" SaaS tools cost $40–$200/month and write in stiff corporate-speak nobody trusts.
 
 This tool is the simplest possible version: one textarea, one button, one good draft. Free forever.
 
