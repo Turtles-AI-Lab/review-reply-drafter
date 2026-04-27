@@ -30,4 +30,4 @@ MIT — do whatever, no warranty. See [LICENSE](LICENSE).
 
 ## Built by
 
-[Turtles Lab](https://turtleslab.greeniafamily.online/) — practical AI for mom-and-pop shops, Orlando, FL.
+[Turtles Lab](https://turtleslab.greeniafamily.online/) — practical AI for local businesses, Orlando, FL.
